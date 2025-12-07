@@ -30,11 +30,6 @@ export default function Header() {
             Products
           </Link>
         )}
-        {location.pathname !== "/cart" && (
-          <Link style={{ color: "white" }} to="/cart">
-            Cart
-          </Link>
-        )}
 
         <Link
           to="/cart"

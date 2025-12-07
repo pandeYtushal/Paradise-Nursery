@@ -4,7 +4,7 @@ export const plants = [
     name: "Snake Plant",
     price: 25,
     category: "Low Light",
-    image: "https://via.placeholder.com/120x120?text=Snake+Plant",
+    image: "./src/assets/Snake_Plant.png",
   },
   {
     id: 2,
